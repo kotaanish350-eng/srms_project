@@ -170,7 +170,7 @@ void adminMenu() {
     int c;
     while (1) {
         printf("\nADMIN MENU\n");
-        printf("1.Add\n2.Display\n3.Search\n4.Update\n5.Delete\n6.Logout\n");
+        printf("1.Add student details\n2.Display student details\n3.Search student details\n4.Update student details\n5.Delete student details\n6.Logout student details\n");
         scanf("%d",&c);
         if(c==1)addStudent();
         else if(c==2)displayStudents();
@@ -220,4 +220,5 @@ int main() {
     else guestMenu();
 
     return 0;
+
 }
